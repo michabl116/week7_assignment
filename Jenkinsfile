@@ -1,6 +1,7 @@
 pipeline {
     agent any
     tools{
+    git 'Git'
         maven 'Maven3'
 
     }
