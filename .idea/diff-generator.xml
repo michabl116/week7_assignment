@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DiffGenerationConfig">
+    <option name="snapshotDbValue" value="1359fb83-d00c-4335-90b1-76b90349117a" />
+    <option name="sourceDbValue" value="1359fb83-d00c-4335-90b1-76b90349117a" />
+    <option name="sourceDiffType" value="DB" />
+    <option name="targetDbValue" value="1359fb83-d00c-4335-90b1-76b90349117a" />
+  </component>
+</project>
