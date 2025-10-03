@@ -24,7 +24,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git branch: 'master', url: 'https://github.com/michabl116/week7_assignment.git'
+                git branch: 'main', url: 'https://github.com/michabl116/week7_assignment.git'
             }
         }
 
